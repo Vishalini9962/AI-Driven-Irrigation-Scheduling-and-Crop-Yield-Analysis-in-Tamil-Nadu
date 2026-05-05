@@ -1,0 +1,112 @@
+/* App.css */
+
+/* Land Component Styles */
+.land-container {
+    min-height: 100vh;
+    background-image: url('/agro.jpeg'); /* Use the same background image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    box-sizing: border-box;
+}
+
+.land-container h2 {
+    color: #2E8B57; /* Dark green for headings */
+    margin-bottom: 20px;
+}
+
+.land-container select {
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: white;
+    color: #333;
+    width: 80%; /* Ensure the select field is not too wide */
+    max-width: 300px; /* Limit maximum width */
+}
+
+.land-container button {
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Green color for buttons */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px; /* Add some space above the button */
+}
+
+.land-container button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.land-container .result-box {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center; /* Center text inside the result box */
+}
+
+.land-container .result-box h3 {
+    color: #2E8B57; /* Dark green for headings */
+    margin-bottom: 10px;
+}
+
+.land-container .result-box p {
+    color: #333;
+    font-size: 16px;
+}
+
+/* Input Field Styles */
+.land-container .input-field {
+    padding: 20px;
+    margin-top: 10px;
+    width: 80%; /* Ensure the input field is not too wide */
+    max-width: 300px; /* Limit maximum width */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center; /* Center text inside the input field */
+}
+
+.land-container .input-field:focus {
+    outline: none;
+    border-color: #66afe9;
+    box-shadow: 0 0 8px rgba(102, 175, 233, 0.6);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .land-container select {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .land-container button {
+        width: 100%;
+    }
+
+    .land-container .result-box {
+        width: 100%;
+    }
+
+    .land-container .input-field {
+        width: 100%; /* Full width on smaller screens */
+        max-width: none;
+    }
+}

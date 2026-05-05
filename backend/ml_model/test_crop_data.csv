@@ -1,0 +1,1102 @@
+crop	rainfall	temperature	soil_type	adaptation_suggestion
+Wheat	90	23	Loamy	Hydroponic Cultivation
+Sugarcane	187	34	Clay	Organic Fertilizers
+Tomato	172	22	Sandy	Drip Irrigation
+Sugarcane	87	32	Sandy	Conservation Tillage
+Cotton	170	39	Chalky	Conservation Tillage
+Sugarcane	171	35	Peaty	Crop Rotation
+Sugarcane	162	32	Sandy	Integrated Pest Management
+Millet	82	40	Chalky	Conservation Tillage
+Tomato	89	39	Silty	Cover Cropping
+Rice	165	23	Chalky	Drip Irrigation
+Soybean	181	39	Silty	Drip Irrigation
+Cotton	182	24	Clay	Mulching
+Rice	85	32	Sandy	Integrated Pest Management
+Maize	78	34	Peaty	Irrigation Scheduling
+Rice	56	40	Silty	Drip Irrigation
+Wheat	60	22	Sandy	Terrace Farming
+Maize	164	40	Sandy	Integrated Pest Management
+Maize	119	22	Chalky	Crop Rotation
+Cotton	138	30	Loamy	Terrace Farming
+Barley	177	32	Loamy	Precision Farming
+Tomato	173	21	Sandy	Terrace Farming
+Potato	197	23	Chalky	Rainwater Harvesting
+Rice	50	35	Loamy	Cover Cropping
+Potato	158	37	Peaty	Integrated Pest Management
+Sugarcane	156	40	Chalky	Hydroponic Cultivation
+Sugarcane	140	37	Sandy	Mulching
+
+Tomato	59	29	Loamy	Irrigation Scheduling
+Tomato	177	25	Chalky	Conservation Tillage
+Millet	64	25	Peaty	Fertilizer Management
+Maize	144	36	Silty	Terrace Farming
+Wheat	85	23	Silty	Drought-Resistant Varieties
+Millet	72	35	Clay	Conservation Tillage
+Maize	176	28	Peaty	Crop Rotation
+Barley	160	30	Loamy	Soil Amendment
+Potato	153	33	Peaty	Terrace Farming
+Soybean	86	22	Sandy	Hydroponic Cultivation
+Tomato	136	39	Loamy	Crop Rotation
+Maize	54	24	Clay	Precision Farming
+Barley	64	33	Loamy	Rainwater Harvesting
+Maize	90	33	Silty	Integrated Pest Management
+Rice	192	24	Chalky	Terrace Farming
+Potato	200	31	Peaty	Fertilizer Management
+Cotton	95	20	Silty	Irrigation Scheduling
+Soybean	195	29	Chalky	Crop Rotation
+Soybean	51	29	Loamy	Hydroponic Cultivation
+Tomato	66	39	Chalky	Conservation Tillage
+Barley	178	22	Chalky	Agroforestry
+Tomato	121	36	Clay	Mulching
+Sugarcane	160	20	Peaty	Conservation Tillage
+Wheat	142	27	Sandy	Integrated Pest Management
+Cotton	50	27	Loamy	Cover Cropping
+Potato	131	31	Sandy	Mulching
+Cotton	82	31	Clay	Precision Farming
+Cotton	130	22	Silty	Crop Rotation
+Sugarcane	98	28	Peaty	Agroforestry
+Cotton	72	36	Sandy	Mulching
+Maize	54	39	Clay	Conservation Tillage
+Barley	107	28	Silty	Crop Rotation
+Millet	147	31	Peaty	Terrace Farming
+Sugarcane	90	23	Loamy	Crop Rotation
+Cotton	88	23	Loamy	Fertilizer Management
+Maize	174	22	Clay	Fertilizer Management
+Maize	78	33	Chalky	Agroforestry
+Tomato	89	36	Chalky	Hydroponic Cultivation
+Wheat	161	37	Sandy	Agroforestry
+Sugarcane	78	25	Clay	Organic Fertilizers
+Potato	62	37	Clay	Organic Fertilizers
+Maize	85	31	Silty	Drip Irrigation
+Tomato	104	39	Peaty	Terrace Farming
+Potato	78	37	Silty	Agroforestry
+Potato	195	35	Peaty	Hydroponic Cultivation
+Potato	78	39	Loamy	Integrated Pest Management
+Soybean	144	28	Loamy	Irrigation Scheduling
+Barley	66	34	Loamy	Terrace Farming
+Millet	103	38	Silty	Drought-Resistant Varieties
+Rice	94	34	Peaty	Fertilizer Management
+Potato	162	25	Silty	Mulching
+Soybean	50	40	Chalky	Drip Irrigation
+Sugarcane	81	22	Peaty	Precision Farming
+Cotton	117	40	Sandy	Terrace Farming
+Millet	85	34	Loamy	Drip Irrigation
+Tomato	84	40	Peaty	Drip Irrigation
+Maize	103	27	Sandy	Agroforestry
+Millet	75	33	Chalky	Crop Rotation
+Barley	130	33	Peaty	Conservation Tillage
+Potato	168	36	Silty	Rainwater Harvesting
+Cotton	186	23	Chalky	Mulching
+Rice	85	35	Chalky	Crop Rotation
+Wheat	79	28	Loamy	Drought-Resistant Varieties
+Maize	126	35	Peaty	Soil Amendment
+Potato	96	24	Peaty	Drought-Resistant Varieties
+Wheat	62	24	Sandy	Conservation Tillage
+Tomato	59	34	Sandy	Fertilizer Management
+Potato	76	32	Sandy	Drip Irrigation
+Tomato	181	33	Chalky	Integrated Pest Management
+Rice	192	33	Loamy	Terrace Farming
+Cotton	171	31	Loamy	Rainwater Harvesting
+Cotton	96	25	Clay	Rainwater Harvesting
+Cotton	77	24	Sandy	Mulching
+Barley	133	35	Silty	Irrigation Scheduling
+Millet	124	25	Clay	Soil Amendment
+Cotton	178	21	Chalky	Drip Irrigation
+Sugarcane	88	25	Loamy	Hydroponic Cultivation
+Soybean	159	36	Sandy	Drought-Resistant Varieties
+Maize	198	34	Sandy	Soil Amendment
+Sugarcane	164	38	Peaty	Integrated Pest Management
+Tomato	156	21	Peaty	Soil Amendment
+Barley	76	26	Loamy	Drought-Resistant Varieties
+Soybean	79	33	Sandy	Drought-Resistant Varieties
+Rice	109	28	Chalky	Drip Irrigation
+Rice	144	34	Chalky	Integrated Pest Management
+Maize	82	22	Peaty	Mulching
+Barley	146	38	Chalky	Terrace Farming
+Sugarcane	131	33	Peaty	Drought-Resistant Varieties
+Potato	88	37	Sandy	Hydroponic Cultivation
+Rice	117	37	Loamy	Irrigation Scheduling
+Tomato	92	40	Peaty	Organic Fertilizers
+Sugarcane	88	32	Sandy	Rainwater Harvesting
+Wheat	100	28	Loamy	Hydroponic Cultivation
+Cotton	91	25	Loamy	Integrated Pest Management
+Millet	109	21	Silty	Rainwater Harvesting
+Millet	116	20	Chalky	Drought-Resistant Varieties
+Maize	155	28	Loamy	Crop Rotation
+Tomato	67	27	Silty	Rainwater Harvesting
+Rice	167	26	Sandy	Crop Rotation
+Wheat	108	29	Loamy	Organic Fertilizers
+Rice	166	27	Loamy	Terrace Farming
+Tomato	144	25	Peaty	Agroforestry
+Potato	72	38	Silty	Fertilizer Management
+Rice	184	34	Chalky	Organic Fertilizers
+Wheat	96	26	Sandy	Irrigation Scheduling
+Rice	190	25	Chalky	Drought-Resistant Varieties
+Rice	160	30	Peaty	Fertilizer Management
+Millet	127	28	Chalky	Crop Rotation
+Wheat	54	32	Loamy	Drought-Resistant Varieties
+Wheat	165	26	Loamy	Conservation Tillage
+Rice	93	25	Chalky	Rainwater Harvesting
+Barley	89	28	Chalky	Irrigation Scheduling
+Soybean	200	21	Clay	Crop Rotation
+Tomato	79	38	Sandy	Organic Fertilizers
+Potato	155	33	Loamy	Rainwater Harvesting
+Millet	68	29	Peaty	Drought-Resistant Varieties
+Wheat	150	32	Chalky	Precision Farming
+Maize	143	29	Sandy	Terrace Farming
+Wheat	52	36	Silty	Terrace Farming
+Millet	73	26	Chalky	Fertilizer Management
+Cotton	196	26	Sandy	Irrigation Scheduling
+Maize	60	26	Sandy	Irrigation Scheduling
+Millet	123	21	Clay	Irrigation Scheduling
+Potato	60	39	Clay	Precision Farming
+Wheat	147	22	Sandy	Precision Farming
+Tomato	87	20	Peaty	Rainwater Harvesting
+Maize	149	38	Loamy	Drip Irrigation
+Wheat	71	24	Clay	Agroforestry
+Maize	82	32	Clay	Mulching
+Rice	124	25	Sandy	Cover Cropping
+Millet	194	32	Silty	Hydroponic Cultivation
+Barley	132	20	Sandy	Irrigation Scheduling
+Maize	59	39	Loamy	Irrigation Scheduling
+Millet	66	37	Peaty	Rainwater Harvesting
+Maize	154	37	Clay	Rainwater Harvesting
+Rice	135	28	Chalky	Hydroponic Cultivation
+Soybean	148	39	Peaty	Crop Rotation
+Tomato	144	40	Clay	Mulching
+Maize	85	30	Sandy	Conservation Tillage
+Soybean	189	37	Silty	Rainwater Harvesting
+Maize	179	25	Loamy	Organic Fertilizers
+Wheat	72	35	Loamy	Terrace Farming
+Maize	148	36	Chalky	Terrace Farming
+Maize	121	36	Silty	Rainwater Harvesting
+Sugarcane	168	23	Silty	Fertilizer Management
+Rice	106	29	Clay	Agroforestry
+Cotton	110	34	Loamy	Cover Cropping
+Cotton	57	28	Chalky	Drip Irrigation
+Sugarcane	141	39	Silty	Conservation Tillage
+Potato	119	30	Silty	Drought-Resistant Varieties
+Wheat	176	27	Silty	Precision Farming
+Potato	105	34	Peaty	Organic Fertilizers
+Tomato	178	37	Sandy	Agroforestry
+Cotton	83	20	Silty	Rainwater Harvesting
+Barley	85	33	Loamy	Agroforestry
+Sugarcane	54	20	Sandy	Agroforestry
+Potato	77	29	Peaty	Mulching
+Millet	88	40	Chalky	Agroforestry
+Millet	114	40	Loamy	Organic Fertilizers
+Sugarcane	107	33	Peaty	Fertilizer Management
+Soybean	61	39	Silty	Agroforestry
+Millet	88	36	Clay	Terrace Farming
+Wheat	167	39	Chalky	Rainwater Harvesting
+Tomato	54	21	Sandy	Mulching
+Sugarcane	86	38	Clay	Drip Irrigation
+Cotton	93	35	Silty	Cover Cropping
+Potato	51	38	Silty	Cover Cropping
+Cotton	81	33	Loamy	Terrace Farming
+Potato	188	29	Chalky	Fertilizer Management
+Barley	108	37	Peaty	Terrace Farming
+Soybean	78	27	Silty	Conservation Tillage
+Maize	63	28	Loamy	Irrigation Scheduling
+Tomato	160	23	Sandy	Organic Fertilizers
+Millet	146	39	Clay	Crop Rotation
+Tomato	169	20	Sandy	Crop Rotation
+Barley	193	28	Loamy	Cover Cropping
+Wheat	184	24	Silty	Terrace Farming
+Wheat	138	38	Loamy	Hydroponic Cultivation
+Cotton	198	36	Loamy	Integrated Pest Management
+Sugarcane	137	31	Clay	Organic Fertilizers
+Barley	55	38	Sandy	Cover Cropping
+Tomato	187	23	Peaty	Hydroponic Cultivation
+Wheat	192	26	Chalky	Soil Amendment
+Potato	164	28	Sandy	Precision Farming
+Maize	74	27	Loamy	Precision Farming
+Potato	84	39	Loamy	Drip Irrigation
+Rice	197	25	Loamy	Hydroponic Cultivation
+Rice	141	26	Loamy	Organic Fertilizers
+Potato	149	38	Clay	Drip Irrigation
+Maize	155	23	Chalky	Organic Fertilizers
+Maize	132	33	Peaty	Terrace Farming
+Soybean	150	37	Loamy	Rainwater Harvesting
+Potato	186	36	Loamy	Hydroponic Cultivation
+Potato	100	36	Sandy	Rainwater Harvesting
+Millet	124	22	Chalky	Conservation Tillage
+Rice	107	38	Chalky	Terrace Farming
+Cotton	74	35	Loamy	Fertilizer Management
+Potato	128	23	Silty	Conservation Tillage
+Soybean	91	24	Clay	Mulching
+Millet	157	21	Loamy	Organic Fertilizers
+Maize	94	40	Peaty	Mulching
+Maize	194	35	Loamy	Fertilizer Management
+Tomato	187	40	Peaty	Rainwater Harvesting
+Sugarcane	83	24	Peaty	Soil Amendment
+Rice	126	31	Loamy	Rainwater Harvesting
+Cotton	113	32	Clay	Precision Farming
+Maize	176	20	Sandy	Agroforestry
+Wheat	70	30	Loamy	Rainwater Harvesting
+Sugarcane	175	31	Loamy	Mulching
+Tomato	161	27	Clay	Irrigation Scheduling
+Wheat	134	25	Silty	Rainwater Harvesting
+Cotton	110	23	Sandy	Irrigation Scheduling
+Sugarcane	191	40	Clay	Integrated Pest Management
+Rice	121	26	Chalky	Cover Cropping
+Sugarcane	79	39	Chalky	Mulching
+Tomato	172	28	Silty	Irrigation Scheduling
+Soybean	102	38	Chalky	Drip Irrigation
+Cotton	89	39	Loamy	Fertilizer Management
+Barley	78	21	Chalky	Rainwater Harvesting
+Tomato	68	34	Silty	Crop Rotation
+Tomato	194	34	Loamy	Agroforestry
+Millet	135	24	Clay	Rainwater Harvesting
+Soybean	78	32	Silty	Mulching
+Wheat	153	20	Clay	Drip Irrigation
+Potato	85	30	Peaty	Cover Cropping
+Wheat	133	25	Silty	Rainwater Harvesting
+Cotton	124	24	Chalky	Agroforestry
+Sugarcane	108	31	Sandy	Cover Cropping
+Potato	177	27	Sandy	Fertilizer Management
+Millet	146	24	Clay	Irrigation Scheduling
+Millet	63	20	Silty	Cover Cropping
+Maize	113	20	Clay	Cover Cropping
+Cotton	111	36	Clay	Fertilizer Management
+Tomato	169	38	Clay	Mulching
+Rice	70	29	Peaty	Integrated Pest Management
+Soybean	144	38	Sandy	Agroforestry
+Maize	145	29	Peaty	Mulching
+Barley	51	22	Sandy	Precision Farming
+Soybean	177	20	Peaty	Fertilizer Management
+Potato	100	32	Sandy	Irrigation Scheduling
+Wheat	160	21	Chalky	Conservation Tillage
+Millet	189	23	Silty	Agroforestry
+Barley	96	25	Peaty	Terrace Farming
+Millet	161	35	Silty	Fertilizer Management
+Barley	105	31	Clay	Drip Irrigation
+Millet	130	23	Loamy	Integrated Pest Management
+Cotton	147	38	Peaty	Terrace Farming
+Rice	64	34	Loamy	Crop Rotation
+Millet	129	28	Chalky	Fertilizer Management
+Millet	59	29	Chalky	Terrace Farming
+Potato	183	26	Sandy	Irrigation Scheduling
+Millet	113	35	Loamy	Terrace Farming
+Soybean	59	26	Peaty	Drip Irrigation
+Sugarcane	191	30	Silty	Mulching
+Potato	191	20	Sandy	Mulching
+Barley	152	35	Sandy	Conservation Tillage
+Potato	76	23	Loamy	Mulching
+Millet	109	38	Sandy	Drought-Resistant Varieties
+Maize	92	36	Peaty	Mulching
+Soybean	176	36	Silty	Soil Amendment
+Barley	196	25	Loamy	Crop Rotation
+Rice	97	39	Silty	Soil Amendment
+Barley	110	27	Peaty	Soil Amendment
+Soybean	149	33	Peaty	Irrigation Scheduling
+Barley	172	23	Sandy	Hydroponic Cultivation
+Potato	115	38	Peaty	Integrated Pest Management
+Tomato	84	33	Clay	Terrace Farming
+Rice	166	24	Loamy	Rainwater Harvesting
+Rice	198	29	Loamy	Hydroponic Cultivation
+Barley	171	32	Chalky	Crop Rotation
+Tomato	184	24	Loamy	Agroforestry
+Soybean	126	39	Loamy	Organic Fertilizers
+Wheat	58	27	Peaty	Agroforestry
+Sugarcane	89	31	Clay	Conservation Tillage
+Sugarcane	88	22	Sandy	Integrated Pest Management
+Barley	97	29	Clay	Conservation Tillage
+Tomato	97	27	Chalky	Hydroponic Cultivation
+Barley	50	20	Peaty	Crop Rotation
+Millet	143	20	Chalky	Cover Cropping
+Rice	152	38	Peaty	Drip Irrigation
+Potato	133	38	Chalky	Agroforestry
+Soybean	143	20	Loamy	Drip Irrigation
+Maize	117	23	Clay	Soil Amendment
+Wheat	107	23	Chalky	Crop Rotation
+Soybean	87	23	Silty	Rainwater Harvesting
+Barley	154	22	Clay	Cover Cropping
+Maize	52	39	Sandy	Drip Irrigation
+Barley	117	23	Sandy	Drought-Resistant Varieties
+Millet	159	31	Silty	Soil Amendment
+Soybean	80	22	Silty	Rainwater Harvesting
+Millet	159	32	Peaty	Cover Cropping
+Cotton	86	35	Loamy	Cover Cropping
+Cotton	155	23	Clay	Conservation Tillage
+Cotton	75	26	Sandy	Drip Irrigation
+Soybean	132	22	Peaty	Crop Rotation
+Potato	61	24	Peaty	Conservation Tillage
+Rice	123	32	Peaty	Irrigation Scheduling
+Rice	63	40	Silty	Terrace Farming
+Maize	70	31	Clay	Fertilizer Management
+Soybean	136	20	Peaty	Drip Irrigation
+Tomato	180	36	Clay	Drought-Resistant Varieties
+Cotton	104	24	Silty	Cover Cropping
+Rice	61	22	Peaty	Soil Amendment
+Maize	190	21	Clay	Fertilizer Management
+Barley	79	21	Clay	Mulching
+Soybean	187	22	Peaty	Crop Rotation
+Cotton	196	26	Chalky	Rainwater Harvesting
+Wheat	122	34	Loamy	Drought-Resistant Varieties
+Cotton	103	32	Clay	Drip Irrigation
+Soybean	139	20	Clay	Mulching
+Rice	193	28	Chalky	Rainwater Harvesting
+Tomato	145	24	Peaty	Cover Cropping
+Cotton	166	39	Chalky	Cover Cropping
+Wheat	191	26	Sandy	Conservation Tillage
+Soybean	109	33	Silty	Terrace Farming
+Potato	190	22	Peaty	Conservation Tillage
+Millet	130	32	Peaty	Precision Farming
+Maize	174	21	Sandy	Integrated Pest Management
+Wheat	165	29	Sandy	Hydroponic Cultivation
+Maize	74	29	Silty	Drip Irrigation
+Barley	121	37	Sandy	Mulching
+Rice	141	21	Silty	Hydroponic Cultivation
+Cotton	59	36	Chalky	Terrace Farming
+Barley	88	24	Sandy	Soil Amendment
+Millet	195	38	Chalky	Mulching
+Maize	52	39	Clay	Precision Farming
+Tomato	173	22	Sandy	Rainwater Harvesting
+Wheat	56	36	Peaty	Soil Amendment
+Cotton	141	26	Loamy	Soil Amendment
+Cotton	70	37	Sandy	Precision Farming
+Barley	130	35	Peaty	Drip Irrigation
+Cotton	158	27	Peaty	Mulching
+Barley	173	40	Loamy	Irrigation Scheduling
+Maize	79	20	Loamy	Cover Cropping
+Barley	60	38	Peaty	Terrace Farming
+Sugarcane	170	22	Sandy	Drought-Resistant Varieties
+Rice	63	36	Silty	Crop Rotation
+Maize	68	23	Sandy	Drip Irrigation
+Cotton	74	20	Chalky	Cover Cropping
+Barley	199	38	Loamy	Cover Cropping
+Barley	169	25	Clay	Soil Amendment
+Millet	180	30	Silty	Organic Fertilizers
+Maize	120	27	Chalky	Soil Amendment
+Potato	74	24	Clay	Drip Irrigation
+Cotton	115	34	Sandy	Cover Cropping
+Rice	110	38	Loamy	Terrace Farming
+Cotton	100	27	Loamy	Precision Farming
+Millet	146	30	Loamy	Cover Cropping
+Rice	200	22	Clay	Drought-Resistant Varieties
+Barley	71	30	Loamy	Crop Rotation
+Sugarcane	112	35	Clay	Irrigation Scheduling
+Cotton	151	27	Clay	Terrace Farming
+Barley	148	29	Sandy	Rainwater Harvesting
+Sugarcane	198	31	Chalky	Organic Fertilizers
+Barley	139	40	Peaty	Fertilizer Management
+Tomato	106	27	Loamy	Crop Rotation
+Potato	127	29	Peaty	Irrigation Scheduling
+Barley	163	21	Loamy	Mulching
+Sugarcane	82	29	Loamy	Fertilizer Management
+Wheat	110	37	Silty	Cover Cropping
+Maize	81	28	Clay	Hydroponic Cultivation
+Rice	69	39	Clay	Organic Fertilizers
+Cotton	109	34	Silty	Rainwater Harvesting
+Tomato	112	40	Peaty	Crop Rotation
+Potato	155	34	Peaty	Integrated Pest Management
+Soybean	143	23	Sandy	Fertilizer Management
+Wheat	136	35	Silty	Organic Fertilizers
+Barley	93	37	Sandy	Hydroponic Cultivation
+Sugarcane	144	37	Sandy	Crop Rotation
+Millet	130	32	Chalky	Rainwater Harvesting
+Sugarcane	165	20	Silty	Rainwater Harvesting
+Soybean	159	20	Clay	Irrigation Scheduling
+Soybean	83	29	Chalky	Crop Rotation
+Cotton	181	30	Clay	Hydroponic Cultivation
+Millet	99	25	Sandy	Irrigation Scheduling
+Rice	139	26	Clay	Agroforestry
+Maize	146	21	Peaty	Soil Amendment
+Barley	59	32	Peaty	Organic Fertilizers
+Maize	101	28	Loamy	Crop Rotation
+Tomato	62	40	Clay	Hydroponic Cultivation
+Wheat	194	37	Chalky	Terrace Farming
+Wheat	82	33	Chalky	Mulching
+Soybean	186	29	Chalky	Precision Farming
+Cotton	199	25	Silty	Hydroponic Cultivation
+Cotton	50	34	Silty	Crop Rotation
+Tomato	153	23	Chalky	Terrace Farming
+Millet	66	29	Silty	Hydroponic Cultivation
+Sugarcane	95	21	Chalky	Integrated Pest Management
+Sugarcane	128	28	Peaty	Drought-Resistant Varieties
+Barley	152	35	Peaty	Agroforestry
+Soybean	129	33	Clay	Integrated Pest Management
+Tomato	109	20	Silty	Organic Fertilizers
+Millet	79	25	Clay	Hydroponic Cultivation
+Soybean	200	25	Sandy	Fertilizer Management
+Soybean	193	26	Loamy	Crop Rotation
+Potato	107	39	Sandy	Precision Farming
+Barley	186	40	Chalky	Precision Farming
+Sugarcane	132	24	Chalky	Crop Rotation
+Barley	104	30	Clay	Drip Irrigation
+Barley	186	37	Clay	Agroforestry
+Rice	163	20	Chalky	Conservation Tillage
+Tomato	118	29	Sandy	Cover Cropping
+Tomato	150	39	Loamy	Precision Farming
+Wheat	127	33	Peaty	Organic Fertilizers
+Potato	186	35	Chalky	Crop Rotation
+Tomato	74	36	Loamy	Drought-Resistant Varieties
+Wheat	130	24	Chalky	Integrated Pest Management
+Tomato	149	30	Peaty	Hydroponic Cultivation
+Barley	111	34	Loamy	Fertilizer Management
+Maize	73	20	Clay	Agroforestry
+Wheat	146	39	Chalky	Drought-Resistant Varieties
+Soybean	160	32	Chalky	Hydroponic Cultivation
+Tomato	175	20	Sandy	Crop Rotation
+Soybean	106	20	Clay	Integrated Pest Management
+Barley	198	29	Clay	Mulching
+Millet	176	34	Chalky	Rainwater Harvesting
+Millet	87	28	Loamy	Conservation Tillage
+Maize	53	37	Clay	Conservation Tillage
+Soybean	67	30	Silty	Integrated Pest Management
+Millet	198	40	Silty	Rainwater Harvesting
+Wheat	73	28	Chalky	Drip Irrigation
+Tomato	109	26	Sandy	Integrated Pest Management
+Cotton	81	29	Clay	Agroforestry
+Maize	104	22	Peaty	Precision Farming
+Wheat	158	35	Peaty	Cover Cropping
+Wheat	95	31	Loamy	Cover Cropping
+Wheat	173	31	Clay	Soil Amendment
+Soybean	179	39	Peaty	Precision Farming
+Cotton	81	29	Peaty	Rainwater Harvesting
+Wheat	143	32	Peaty	Cover Cropping
+Soybean	56	29	Chalky	Terrace Farming
+Rice	80	31	Sandy	Precision Farming
+Rice	124	26	Sandy	Crop Rotation
+Rice	167	25	Silty	Integrated Pest Management
+Sugarcane	65	31	Loamy	Drought-Resistant Varieties
+Millet	134	21	Peaty	Organic Fertilizers
+Barley	163	31	Silty	Rainwater Harvesting
+Millet	112	36	Clay	Drought-Resistant Varieties
+Rice	156	30	Silty	Terrace Farming
+Rice	93	22	Loamy	Fertilizer Management
+Soybean	107	32	Peaty	Irrigation Scheduling
+Sugarcane	101	39	Silty	Integrated Pest Management
+Millet	107	30	Chalky	Fertilizer Management
+Barley	159	20	Clay	Precision Farming
+Cotton	60	32	Peaty	Soil Amendment
+Potato	112	29	Loamy	Terrace Farming
+Cotton	92	23	Sandy	Irrigation Scheduling
+Rice	175	40	Clay	Precision Farming
+Sugarcane	195	23	Chalky	Hydroponic Cultivation
+Potato	91	26	Sandy	Crop Rotation
+Millet	163	34	Clay	Conservation Tillage
+Soybean	111	24	Loamy	Conservation Tillage
+Tomato	94	28	Loamy	Cover Cropping
+Soybean	119	28	Loamy	Terrace Farming
+Sugarcane	94	32	Clay	Agroforestry
+Soybean	109	35	Chalky	Hydroponic Cultivation
+Wheat	65	20	Chalky	Rainwater Harvesting
+Millet	69	35	Clay	Conservation Tillage
+Cotton	183	30	Sandy	Fertilizer Management
+Millet	170	25	Clay	Fertilizer Management
+Rice	145	27	Sandy	Cover Cropping
+Barley	199	35	Loamy	Soil Amendment
+Sugarcane	147	23	Loamy	Cover Cropping
+Potato	150	24	Loamy	Drought-Resistant Varieties
+Sugarcane	101	23	Loamy	Crop Rotation
+Potato	73	37	Sandy	Conservation Tillage
+Potato	92	24	Silty	Integrated Pest Management
+Soybean	66	35	Chalky	Fertilizer Management
+Wheat	106	38	Chalky	Drought-Resistant Varieties
+Rice	168	22	Chalky	Conservation Tillage
+Millet	96	22	Loamy	Agroforestry
+Soybean	106	32	Silty	Drought-Resistant Varieties
+Tomato	105	25	Clay	Precision Farming
+Tomato	69	25	Loamy	Cover Cropping
+Sugarcane	66	32	Chalky	Drought-Resistant Varieties
+Wheat	127	21	Silty	Rainwater Harvesting
+Maize	155	36	Loamy	Drought-Resistant Varieties
+Wheat	182	20	Sandy	Soil Amendment
+Potato	197	31	Silty	Organic Fertilizers
+Soybean	117	26	Chalky	Agroforestry
+Rice	185	33	Silty	Soil Amendment
+Millet	197	29	Loamy	Fertilizer Management
+Potato	158	34	Loamy	Soil Amendment
+Rice	167	27	Silty	Irrigation Scheduling
+Barley	69	29	Chalky	Terrace Farming
+Rice	54	33	Clay	Drip Irrigation
+Cotton	113	34	Sandy	Hydroponic Cultivation
+Cotton	159	26	Loamy	Fertilizer Management
+Potato	148	40	Chalky	Drought-Resistant Varieties
+Millet	90	40	Peaty	Irrigation Scheduling
+Soybean	180	31	Chalky	Rainwater Harvesting
+Cotton	92	30	Silty	Cover Cropping
+Millet	66	29	Chalky	Rainwater Harvesting
+Wheat	104	34	Loamy	Drought-Resistant Varieties
+Potato	138	30	Loamy	Cover Cropping
+Millet	181	36	Chalky	Agroforestry
+Tomato	75	40	Sandy	Conservation Tillage
+Cotton	164	26	Clay	Fertilizer Management
+Soybean	133	30	Peaty	Integrated Pest Management
+Barley	92	28	Loamy	Drip Irrigation
+Soybean	186	29	Peaty	Cover Cropping
+Maize	188	20	Silty	Drought-Resistant Varieties
+Potato	136	29	Chalky	Hydroponic Cultivation
+Soybean	142	22	Sandy	Fertilizer Management
+Potato	177	37	Silty	Cover Cropping
+Maize	110	32	Clay	Mulching
+Soybean	96	34	Sandy	Precision Farming
+Potato	93	39	Silty	Cover Cropping
+Cotton	116	23	Peaty	Drought-Resistant Varieties
+Potato	139	24	Peaty	Terrace Farming
+Tomato	74	27	Peaty	Soil Amendment
+Sugarcane	90	35	Clay	Drought-Resistant Varieties
+Potato	151	36	Silty	Hydroponic Cultivation
+Tomato	59	37	Silty	Irrigation Scheduling
+Wheat	114	30	Loamy	Cover Cropping
+Barley	155	34	Clay	Agroforestry
+Wheat	136	27	Sandy	Rainwater Harvesting
+Maize	145	40	Silty	Crop Rotation
+Barley	83	29	Chalky	Organic Fertilizers
+Rice	107	29	Peaty	Hydroponic Cultivation
+Rice	187	32	Silty	Organic Fertilizers
+Potato	185	21	Chalky	Irrigation Scheduling
+Sugarcane	193	28	Clay	Fertilizer Management
+Tomato	145	28	Sandy	Fertilizer Management
+Millet	137	25	Sandy	Hydroponic Cultivation
+Millet	116	26	Chalky	Drip Irrigation
+Millet	178	28	Sandy	Crop Rotation
+Tomato	97	26	Clay	Soil Amendment
+Rice	183	26	Silty	Crop Rotation
+Barley	182	30	Loamy	Agroforestry
+Soybean	102	28	Clay	Hydroponic Cultivation
+Barley	107	21	Sandy	Crop Rotation
+Sugarcane	127	27	Peaty	Drought-Resistant Varieties
+Cotton	85	26	Clay	Irrigation Scheduling
+Maize	95	21	Clay	Rainwater Harvesting
+Sugarcane	94	40	Sandy	Crop Rotation
+Cotton	56	33	Chalky	Integrated Pest Management
+Barley	103	22	Sandy	Mulching
+Wheat	118	23	Peaty	Fertilizer Management
+Wheat	144	26	Clay	Irrigation Scheduling
+Potato	180	20	Clay	Integrated Pest Management
+Barley	165	21	Chalky	Organic Fertilizers
+Potato	83	36	Clay	Cover Cropping
+Cotton	158	23	Chalky	Soil Amendment
+Maize	102	31	Peaty	Cover Cropping
+Soybean	61	36	Loamy	Agroforestry
+Soybean	187	33	Sandy	Precision Farming
+Sugarcane	114	35	Silty	Terrace Farming
+Barley	186	38	Peaty	Agroforestry
+Tomato	105	23	Clay	Fertilizer Management
+Barley	183	22	Clay	Rainwater Harvesting
+Barley	141	28	Silty	Hydroponic Cultivation
+Sugarcane	104	31	Sandy	Conservation Tillage
+Maize	172	23	Peaty	Soil Amendment
+Potato	84	35	Silty	Drought-Resistant Varieties
+Tomato	152	37	Silty	Agroforestry
+Maize	179	29	Chalky	Terrace Farming
+Potato	129	24	Loamy	Fertilizer Management
+Tomato	156	22	Sandy	Cover Cropping
+Wheat	65	37	Peaty	Mulching
+Tomato	155	32	Clay	Integrated Pest Management
+Wheat	162	27	Silty	Drought-Resistant Varieties
+Rice	103	25	Sandy	Terrace Farming
+Maize	106	31	Silty	Hydroponic Cultivation
+Soybean	92	24	Chalky	Cover Cropping
+Potato	96	26	Silty	Cover Cropping
+Millet	189	30	Silty	Rainwater Harvesting
+Potato	66	33	Chalky	Agroforestry
+Barley	187	24	Silty	Integrated Pest Management
+Sugarcane	144	35	Chalky	Agroforestry
+Rice	80	29	Loamy	Agroforestry
+Cotton	96	31	Loamy	Precision Farming
+Tomato	106	32	Peaty	Soil Amendment
+Maize	116	27	Loamy	Mulching
+Potato	156	31	Peaty	Conservation Tillage
+Barley	85	28	Loamy	Mulching
+Soybean	67	30	Silty	Integrated Pest Management
+Maize	192	28	Sandy	Drought-Resistant Varieties
+Tomato	92	24	Loamy	Conservation Tillage
+Tomato	150	23	Sandy	Integrated Pest Management
+Millet	194	28	Silty	Hydroponic Cultivation
+Millet	139	24	Loamy	Rainwater Harvesting
+Potato	133	37	Loamy	Cover Cropping
+Barley	130	29	Loamy	Conservation Tillage
+Maize	117	26	Loamy	Drought-Resistant Varieties
+Cotton	156	26	Sandy	Precision Farming
+Sugarcane	153	25	Loamy	Crop Rotation
+Potato	153	38	Loamy	Crop Rotation
+Potato	115	25	Silty	Drought-Resistant Varieties
+Soybean	111	34	Chalky	Conservation Tillage
+Barley	164	24	Sandy	Mulching
+Soybean	181	34	Peaty	Crop Rotation
+Sugarcane	195	30	Silty	Drought-Resistant Varieties
+Tomato	142	37	Silty	Cover Cropping
+Sugarcane	111	38	Silty	Irrigation Scheduling
+Wheat	186	20	Peaty	Agroforestry
+Barley	119	31	Clay	Conservation Tillage
+Rice	143	36	Silty	Soil Amendment
+Millet	177	27	Peaty	Agroforestry
+Millet	134	35	Peaty	Rainwater Harvesting
+Millet	152	22	Loamy	Drought-Resistant Varieties
+Potato	116	21	Chalky	Mulching
+Potato	193	27	Chalky	Organic Fertilizers
+Sugarcane	107	33	Silty	Crop Rotation
+Barley	146	23	Clay	Crop Rotation
+Cotton	162	40	Clay	Terrace Farming
+Sugarcane	150	22	Chalky	Organic Fertilizers
+Soybean	90	35	Loamy	Drip Irrigation
+Cotton	144	36	Chalky	Soil Amendment
+Barley	152	40	Silty	Drip Irrigation
+Sugarcane	71	35	Loamy	Precision Farming
+Sugarcane	103	28	Peaty	Irrigation Scheduling
+Barley	124	35	Peaty	Soil Amendment
+Barley	60	34	Silty	Fertilizer Management
+Cotton	163	20	Chalky	Cover Cropping
+Soybean	178	28	Chalky	Fertilizer Management
+Millet	60	27	Peaty	Irrigation Scheduling
+Barley	184	23	Chalky	Drip Irrigation
+Barley	125	22	Sandy	Irrigation Scheduling
+Millet	185	27	Sandy	Hydroponic Cultivation
+Soybean	187	32	Loamy	Rainwater Harvesting
+Cotton	66	40	Clay	Fertilizer Management
+Tomato	142	38	Loamy	Hydroponic Cultivation
+Soybean	177	30	Sandy	Organic Fertilizers
+Barley	72	21	Chalky	Cover Cropping
+Wheat	82	29	Chalky	Drought-Resistant Varieties
+Maize	106	34	Sandy	Integrated Pest Management
+Barley	104	22	Loamy	Organic Fertilizers
+Potato	78	25	Loamy	Drip Irrigation
+Sugarcane	164	20	Chalky	Hydroponic Cultivation
+Potato	157	24	Silty	Terrace Farming
+Potato	140	30	Silty	Cover Cropping
+Tomato	139	21	Sandy	Irrigation Scheduling
+Sugarcane	79	36	Silty	Hydroponic Cultivation
+Soybean	133	20	Clay	Mulching
+Soybean	60	21	Clay	Soil Amendment
+Sugarcane	57	40	Silty	Irrigation Scheduling
+Millet	155	25	Loamy	Fertilizer Management
+Tomato	111	31	Loamy	Agroforestry
+Rice	79	33	Clay	Hydroponic Cultivation
+Barley	129	28	Sandy	Fertilizer Management
+Maize	118	30	Peaty	Crop Rotation
+Wheat	63	25	Peaty	Crop Rotation
+Maize	142	24	Silty	Conservation Tillage
+Soybean	153	33	Sandy	Drip Irrigation
+Tomato	167	33	Chalky	Precision Farming
+Soybean	182	26	Loamy	Fertilizer Management
+Wheat	194	20	Chalky	Mulching
+Wheat	171	29	Loamy	Mulching
+Wheat	50	20	Peaty	Rainwater Harvesting
+Soybean	85	39	Sandy	Drip Irrigation
+Millet	136	39	Clay	Organic Fertilizers
+Tomato	84	25	Chalky	Organic Fertilizers
+Sugarcane	112	26	Silty	Integrated Pest Management
+Millet	159	40	Chalky	Organic Fertilizers
+Barley	134	27	Sandy	Hydroponic Cultivation
+Tomato	126	20	Loamy	Precision Farming
+Wheat	85	23	Peaty	Crop Rotation
+Potato	113	38	Peaty	Crop Rotation
+Rice	71	21	Chalky	Rainwater Harvesting
+Barley	183	28	Silty	Integrated Pest Management
+Sugarcane	129	31	Loamy	Organic Fertilizers
+Maize	128	30	Clay	Conservation Tillage
+Rice	77	30	Sandy	Cover Cropping
+Maize	135	36	Loamy	Integrated Pest Management
+Potato	153	24	Clay	Fertilizer Management
+Cotton	166	34	Peaty	Soil Amendment
+Sugarcane	139	37	Chalky	Terrace Farming
+Barley	89	34	Silty	Terrace Farming
+Maize	133	28	Sandy	Irrigation Scheduling
+Wheat	190	24	Sandy	Terrace Farming
+Rice	152	36	Peaty	Integrated Pest Management
+Sugarcane	96	28	Peaty	Conservation Tillage
+Cotton	121	30	Peaty	Hydroponic Cultivation
+Maize	86	32	Clay	Drought-Resistant Varieties
+Cotton	160	34	Sandy	Mulching
+Rice	167	35	Chalky	Mulching
+Maize	167	37	Sandy	Organic Fertilizers
+Millet	158	20	Silty	Drip Irrigation
+Barley	66	38	Peaty	Drip Irrigation
+Soybean	135	38	Clay	Integrated Pest Management
+Barley	149	22	Sandy	Conservation Tillage
+Barley	164	37	Chalky	Conservation Tillage
+Potato	74	25	Peaty	Organic Fertilizers
+Rice	81	40	Peaty	Soil Amendment
+Potato	64	23	Sandy	Agroforestry
+Tomato	82	23	Silty	Hydroponic Cultivation
+Rice	184	24	Peaty	Precision Farming
+Millet	183	33	Sandy	Integrated Pest Management
+Tomato	174	31	Chalky	Irrigation Scheduling
+Sugarcane	142	23	Silty	Hydroponic Cultivation
+Cotton	66	40	Clay	Organic Fertilizers
+Barley	156	34	Clay	Mulching
+Tomato	127	23	Peaty	Drip Irrigation
+Rice	154	37	Peaty	Organic Fertilizers
+Maize	173	27	Loamy	Organic Fertilizers
+Cotton	91	35	Loamy	Irrigation Scheduling
+Millet	84	29	Peaty	Rainwater Harvesting
+Millet	169	28	Sandy	Cover Cropping
+Millet	121	27	Chalky	Soil Amendment
+Barley	180	25	Chalky	Organic Fertilizers
+Cotton	163	23	Peaty	Drought-Resistant Varieties
+Millet	167	33	Silty	Conservation Tillage
+Cotton	61	40	Clay	Irrigation Scheduling
+Soybean	104	39	Clay	Cover Cropping
+Wheat	79	38	Chalky	Hydroponic Cultivation
+Millet	90	39	Clay	Precision Farming
+Millet	67	28	Loamy	Irrigation Scheduling
+Cotton	76	39	Peaty	Integrated Pest Management
+Cotton	61	32	Clay	Soil Amendment
+Tomato	135	39	Clay	Conservation Tillage
+Tomato	116	30	Silty	Cover Cropping
+Maize	163	32	Silty	Fertilizer Management
+Potato	107	32	Chalky	Hydroponic Cultivation
+Tomato	191	33	Clay	Fertilizer Management
+Soybean	128	34	Chalky	Integrated Pest Management
+Soybean	177	28	Sandy	Organic Fertilizers
+Potato	160	26	Sandy	Conservation Tillage
+Cotton	105	32	Sandy	Fertilizer Management
+Millet	67	35	Loamy	Irrigation Scheduling
+Soybean	62	32	Clay	Precision Farming
+Maize	169	21	Loamy	Organic Fertilizers
+Soybean	65	34	Loamy	Drip Irrigation
+Sugarcane	173	21	Silty	Drought-Resistant Varieties
+Rice	154	40	Clay	Drip Irrigation
+Tomato	70	39	Sandy	Organic Fertilizers
+Soybean	149	35	Loamy	Fertilizer Management
+Millet	184	23	Silty	Drought-Resistant Varieties
+Maize	156	32	Silty	Organic Fertilizers
+Wheat	61	36	Sandy	Cover Cropping
+Sugarcane	173	24	Silty	Integrated Pest Management
+Maize	66	37	Chalky	Organic Fertilizers
+Sugarcane	194	26	Peaty	Fertilizer Management
+Millet	116	32	Chalky	Rainwater Harvesting
+Potato	138	31	Silty	Drip Irrigation
+Sugarcane	58	22	Peaty	Soil Amendment
+Cotton	55	29	Peaty	Drip Irrigation
+Rice	154	23	Loamy	Conservation Tillage
+Millet	121	22	Peaty	Integrated Pest Management
+Maize	156	24	Loamy	Organic Fertilizers
+Wheat	121	24	Silty	Terrace Farming
+Barley	76	23	Chalky	Crop Rotation
+Soybean	56	22	Loamy	Crop Rotation
+Barley	65	36	Loamy	Drip Irrigation
+Sugarcane	155	32	Sandy	Fertilizer Management
+Rice	104	21	Loamy	Organic Fertilizers
+Cotton	80	37	Peaty	Hydroponic Cultivation
+Barley	168	29	Clay	Hydroponic Cultivation
+Tomato	141	24	Clay	Conservation Tillage
+Wheat	113	30	Chalky	Agroforestry
+Soybean	198	34	Clay	Integrated Pest Management
+Rice	107	26	Sandy	Mulching
+Millet	78	28	Clay	Crop Rotation
+Rice	176	29	Silty	Rainwater Harvesting
+Wheat	179	33	Silty	Crop Rotation
+Barley	176	22	Silty	Rainwater Harvesting
+Barley	125	37	Clay	Hydroponic Cultivation
+Soybean	115	20	Clay	Fertilizer Management
+Millet	115	28	Sandy	Irrigation Scheduling
+Wheat	109	22	Silty	Irrigation Scheduling
+Maize	178	36	Peaty	Fertilizer Management
+Cotton	72	21	Loamy	Drip Irrigation
+Soybean	199	21	Clay	Fertilizer Management
+Tomato	134	40	Chalky	Precision Farming
+Potato	170	20	Loamy	Fertilizer Management
+Barley	171	29	Clay	Conservation Tillage
+Maize	78	36	Chalky	Fertilizer Management
+Rice	196	25	Peaty	Soil Amendment
+Cotton	101	33	Silty	Irrigation Scheduling
+Potato	74	39	Sandy	Precision Farming
+Rice	118	40	Loamy	Conservation Tillage
+Potato	113	38	Sandy	Irrigation Scheduling
+Sugarcane	178	31	Peaty	Hydroponic Cultivation
+Cotton	172	22	Clay	Conservation Tillage
+Wheat	190	39	Sandy	Irrigation Scheduling
+Sugarcane	164	40	Chalky	Integrated Pest Management
+Millet	103	39	Sandy	Agroforestry
+Soybean	94	35	Sandy	Precision Farming
+Cotton	135	23	Peaty	Irrigation Scheduling
+Barley	187	29	Chalky	Cover Cropping
+Wheat	59	35	Silty	Terrace Farming
+Rice	104	23	Peaty	Mulching
+Soybean	135	20	Silty	Drip Irrigation
+Tomato	194	22	Loamy	Integrated Pest Management
+Tomato	98	25	Loamy	Terrace Farming
+Rice	178	36	Silty	Drip Irrigation
+Millet	97	40	Loamy	Rainwater Harvesting
+Soybean	90	30	Peaty	Agroforestry
+Sugarcane	111	35	Chalky	Integrated Pest Management
+Rice	112	28	Peaty	Mulching
+Barley	173	32	Loamy	Fertilizer Management
+Potato	72	37	Loamy	Conservation Tillage
+Rice	52	38	Chalky	Rainwater Harvesting
+Soybean	83	35	Peaty	Mulching
+Tomato	68	29	Chalky	Rainwater Harvesting
+Sugarcane	132	31	Chalky	Organic Fertilizers
+Potato	88	37	Loamy	Fertilizer Management
+Barley	169	33	Silty	Drought-Resistant Varieties
+Rice	62	30	Sandy	Mulching
+Millet	190	24	Clay	Precision Farming
+Millet	85	36	Loamy	Fertilizer Management
+Potato	179	33	Clay	Irrigation Scheduling
+Wheat	71	22	Silty	Drip Irrigation
+Millet	192	25	Silty	Precision Farming
+Maize	149	35	Sandy	Fertilizer Management
+Barley	123	30	Silty	Precision Farming
+Maize	93	37	Silty	Cover Cropping
+Cotton	179	30	Silty	Fertilizer Management
+Barley	119	26	Sandy	Organic Fertilizers
+Millet	74	23	Loamy	Terrace Farming
+Maize	127	40	Silty	Drought-Resistant Varieties
+Soybean	67	26	Loamy	Mulching
+Millet	154	37	Peaty	Crop Rotation
+Potato	142	24	Chalky	Conservation Tillage
+Soybean	63	39	Clay	Precision Farming
+Potato	191	22	Peaty	Agroforestry
+Potato	144	34	Chalky	Hydroponic Cultivation
+Potato	92	20	Clay	Irrigation Scheduling
+Millet	167	40	Peaty	Drought-Resistant Varieties
+Maize	185	24	Loamy	Drought-Resistant Varieties
+Rice	145	32	Loamy	Drip Irrigation
+Maize	161	29	Clay	Rainwater Harvesting
+Wheat	76	36	Loamy	Fertilizer Management
+Rice	95	35	Sandy	Drip Irrigation
+Millet	69	23	Clay	Precision Farming
+Sugarcane	56	31	Chalky	Fertilizer Management
+Barley	126	26	Sandy	Conservation Tillage
+Cotton	146	39	Clay	Hydroponic Cultivation
+Potato	63	28	Silty	Drought-Resistant Varieties
+Millet	111	40	Clay	Precision Farming
+Rice	186	28	Clay	Irrigation Scheduling
+Rice	80	24	Chalky	Conservation Tillage
+Maize	196	37	Silty	Integrated Pest Management
+Wheat	88	36	Chalky	Terrace Farming
+Cotton	135	37	Clay	Rainwater Harvesting
+Maize	169	22	Peaty	Drought-Resistant Varieties
+Maize	176	27	Chalky	Drip Irrigation
+Soybean	85	24	Peaty	Terrace Farming
+Soybean	169	24	Clay	Rainwater Harvesting
+Sugarcane	118	30	Loamy	Soil Amendment
+Wheat	142	38	Clay	Crop Rotation
+Rice	135	31	Chalky	Drip Irrigation
+Rice	107	36	Silty	Integrated Pest Management
+Rice	189	20	Sandy	Integrated Pest Management
+Potato	143	32	Chalky	Agroforestry
+Soybean	112	34	Sandy	Irrigation Scheduling
+Potato	64	34	Sandy	Soil Amendment
+Wheat	142	38	Chalky	Mulching
+Maize	168	37	Peaty	Terrace Farming
+Potato	184	39	Loamy	Agroforestry
+Maize	136	34	Silty	Organic Fertilizers
+Potato	160	26	Chalky	Irrigation Scheduling
+Rice	131	22	Chalky	Precision Farming
+Soybean	92	21	Chalky	Crop Rotation
+Millet	117	36	Silty	Rainwater Harvesting
+Soybean	107	26	Clay	Irrigation Scheduling
+Cotton	196	28	Sandy	Mulching
+Rice	114	34	Peaty	Integrated Pest Management
+Tomato	197	39	Silty	Soil Amendment
+Millet	151	27	Loamy	Integrated Pest Management
+Potato	142	20	Chalky	Cover Cropping
+Wheat	64	24	Clay	Hydroponic Cultivation
+Cotton	120	30	Silty	Agroforestry
+Potato	169	36	Loamy	Fertilizer Management
+Barley	160	32	Sandy	Rainwater Harvesting
+Sugarcane	150	29	Silty	Precision Farming
+Wheat	133	38	Chalky	Drought-Resistant Varieties
+Sugarcane	144	21	Loamy	Soil Amendment
+Sugarcane	163	23	Silty	Drip Irrigation
+Tomato	112	21	Sandy	Irrigation Scheduling
+Maize	200	31	Sandy	Cover Cropping
+Tomato	121	28	Sandy	Drip Irrigation
+Maize	94	24	Peaty	Crop Rotation
+Rice	93	36	Sandy	Mulching
+Rice	89	28	Loamy	Hydroponic Cultivation
+Soybean	181	29	Peaty	Soil Amendment
+Tomato	183	34	Peaty	Drought-Resistant Varieties
+Wheat	107	38	Silty	Organic Fertilizers
+Rice	128	28	Loamy	Terrace Farming
+Barley	187	20	Sandy	Rainwater Harvesting
+Maize	52	22	Chalky	Conservation Tillage
+Maize	72	33	Loamy	Rainwater Harvesting
+Soybean	100	26	Sandy	Agroforestry
+Cotton	167	30	Chalky	Agroforestry
+Tomato	53	22	Silty	Crop Rotation
+Cotton	72	29	Peaty	Rainwater Harvesting
+Maize	140	30	Peaty	Soil Amendment
+Cotton	69	26	Clay	Agroforestry
+Soybean	139	28	Loamy	Rainwater Harvesting
+Millet	146	37	Chalky	Agroforestry
+Wheat	111	26	Sandy	Organic Fertilizers
+Sugarcane	182	38	Peaty	Cover Cropping
+Soybean	70	21	Peaty	Soil Amendment
+Wheat	104	20	Loamy	Agroforestry
+Barley	129	20	Silty	Drought-Resistant Varieties
+Cotton	93	29	Sandy	Irrigation Scheduling
+Rice	159	26	Peaty	Irrigation Scheduling
+Millet	149	37	Sandy	Mulching
+Barley	78	33	Loamy	Drought-Resistant Varieties
+Cotton	182	37	Silty	Agroforestry
+Potato	88	21	Loamy	Soil Amendment
+Wheat	184	27	Peaty	Hydroponic Cultivation
+Soybean	190	36	Sandy	Hydroponic Cultivation
+Rice	190	31	Clay	Crop Rotation
+Sugarcane	152	39	Peaty	Conservation Tillage
+Maize	111	36	Chalky	Irrigation Scheduling
+Millet	88	25	Sandy	Terrace Farming
+Sugarcane	108	31	Chalky	Irrigation Scheduling
+Cotton	146	20	Loamy	Hydroponic Cultivation
+Millet	53	24	Loamy	Mulching
+Wheat	53	39	Loamy	Fertilizer Management
+Maize	125	36	Loamy	Terrace Farming
+Millet	68	35	Sandy	Terrace Farming
+Millet	140	39	Peaty	Agroforestry
+Cotton	89	20	Peaty	Precision Farming
+Wheat	133	39	Clay	Agroforestry
+Barley	166	24	Peaty	Agroforestry
+Millet	76	25	Chalky	Hydroponic Cultivation
+Millet	153	36	Peaty	Drought-Resistant Varieties
+Tomato	51	25	Silty	Drip Irrigation
+Tomato	186	21	Silty	Soil Amendment
+Potato	185	26	Loamy	Precision Farming
+Rice	176	39	Chalky	Crop Rotation
+Millet	81	36	Silty	Hydroponic Cultivation
+Millet	165	31	Chalky	Terrace Farming
+Cotton	50	22	Chalky	Rainwater Harvesting
+Cotton	123	26	Silty	Soil Amendment
+Barley	175	37	Loamy	Crop Rotation
+Barley	176	27	Sandy	Drip Irrigation
+Maize	195	22	Loamy	Drought-Resistant Varieties
+Tomato	63	29	Peaty	Mulching
+Wheat	117	24	Loamy	Precision Farming
+Maize	70	21	Loamy	Irrigation Scheduling
+Barley	164	26	Clay	Organic Fertilizers
+Maize	171	38	Chalky	Terrace Farming
+Millet	71	28	Clay	Conservation Tillage
+Sugarcane	113	31	Clay	Conservation Tillage
+Rice	118	25	Chalky	Irrigation Scheduling
+Wheat	197	25	Silty	Terrace Farming
+Cotton	194	23	Clay	Rainwater Harvesting
+Sugarcane	87	23	Clay	Drip Irrigation
+Millet	166	35	Silty	Mulching
+Rice	93	39	Sandy	Drought-Resistant Varieties
+Sugarcane	99	27	Peaty	Mulching
+Cotton	116	37	Sandy	Irrigation Scheduling
+Cotton	98	30	Silty	Soil Amendment
+Tomato	86	34	Clay	Fertilizer Management
+Potato	195	35	Sandy	Cover Cropping
+Wheat	120	27	Silty	Irrigation Scheduling
+Tomato	58	20	Chalky	Rainwater Harvesting
+Rice	93	31	Sandy	Cover Cropping
+Sugarcane	197	35	Loamy	Agroforestry
+Wheat	58	39	Sandy	Drip Irrigation
+Tomato	178	25	Loamy	Fertilizer Management
+Rice	162	28	Sandy	Integrated Pest Management
+Cotton	183	39	Loamy	Precision Farming
+Cotton	84	39	Chalky	Integrated Pest Management
+Sugarcane	121	32	Loamy	Soil Amendment
+Millet	101	24	Chalky	Organic Fertilizers
+Rice	141	28	Peaty	Mulching
+Sugarcane	84	25	Loamy	Conservation Tillage
+Potato	177	38	Chalky	Integrated Pest Management
+Maize	98	40	Sandy	Irrigation Scheduling
+Potato	80	21	Peaty	Fertilizer Management
+Tomato	182	39	Peaty	Drought-Resistant Varieties
+Sugarcane	137	27	Silty	Hydroponic Cultivation
+Barley	107	34	Loamy	Conservation Tillage
+Rice	72	26	Silty	Terrace Farming
+Potato	91	39	Sandy	Fertilizer Management
+Tomato	198	22	Clay	Hydroponic Cultivation
+Wheat	165	38	Peaty	Hydroponic Cultivation
+Cotton	188	36	Sandy	Soil Amendment
+Wheat	102	33	Clay	Drought-Resistant Varieties
+Wheat	96	21	Loamy	Mulching
+Wheat	88	26	Clay	Conservation Tillage
+Maize	100	24	Loamy	Soil Amendment
+Barley	62	34	Loamy	Organic Fertilizers
+Millet	156	30	Loamy	Fertilizer Management
+Tomato	177	28	Silty	Crop Rotation
+Potato	56	24	Clay	Precision Farming
+Rice	176	38	Clay	Conservation Tillage
+Potato	145	30	Sandy	Integrated Pest Management
+Soybean	189	35	Sandy	Organic Fertilizers
+Soybean	63	21	Silty	Agroforestry
+Sugarcane	198	29	Chalky	Agroforestry
+Maize	129	24	Chalky	Precision Farming
+Maize	53	20	Chalky	Soil Amendment
+Sugarcane	130	23	Clay	Precision Farming
+Barley	62	32	Chalky	Drip Irrigation
+Barley	99	29	Loamy	Cover Cropping
+Soybean	193	29	Peaty	Mulching
+Rice	120	32	Peaty	Precision Farming
+Sugarcane	87	26	Sandy	Conservation Tillage
+Millet	60	36	Chalky	Agroforestry
+Tomato	184	23	Silty	Drought-Resistant Varieties
+Tomato	178	34	Clay	Rainwater Harvesting
+Potato	131	32	Loamy	Rainwater Harvesting
+Rice	151	28	Clay	Mulching
+Millet	52	23	Loamy	Agroforestry
+Sugarcane	75	27	Loamy	Hydroponic Cultivation
+Maize	95	26	Sandy	Soil Amendment
+Soybean	166	38	Loamy	Mulching
+Potato	92	27	Chalky	Rainwater Harvesting
+Cotton	185	21	Clay	Drought-Resistant Varieties
+Soybean	144	34	Sandy	Integrated Pest Management
+Wheat	198	32	Clay	Rainwater Harvesting
+Barley	148	33	Silty	Agroforestry
+Sugarcane	166	37	Loamy	Soil Amendment
+Sugarcane	178	38	Chalky	Hydroponic Cultivation
+Sugarcane	194	25	Sandy	Precision Farming
+Potato	158	39	Chalky	Organic Fertilizers
+Potato	143	31	Loamy	Integrated Pest Management
+Soybean	77	23	Sandy	Irrigation Scheduling
+Tomato	107	32	Loamy	Mulching
+Millet	110	30	Chalky	Drip Irrigation
+Barley	119	40	Sandy	Crop Rotation
+Millet	120	28	Sandy	Organic Fertilizers
+Rice	198	23	Loamy	Cover Cropping
+Rice	81	37	Peaty	Organic Fertilizers
+Soybean	134	34	Clay	Organic Fertilizers
+Rice	105	40	Peaty	Mulching
+Millet	155	32	Peaty	Terrace Farming
+Millet	106	26	Peaty	Precision Farming
+Millet	181	27	Clay	Agroforestry
+Soybean	77	32	Chalky	Drip Irrigation
+Barley	58	34	Loamy	Organic Fertilizers
+Barley	149	37	Peaty	Cover Cropping
+Wheat	103	37	Silty	Rainwater Harvesting
+Soybean	127	28	Peaty	Precision Farming
+Rice	113	27	Clay	Rainwater Harvesting
+Soybean	107	36	Chalky	Fertilizer Management
+Tomato	81	36	Clay	Irrigation Scheduling
+Cotton	74	40	Sandy	Drip Irrigation
+Tomato	137	25	Loamy	Mulching
+Rice	104	27	Clay	Irrigation Scheduling
+Maize	105	26	Sandy	Mulching
+Maize	85	39	Chalky	Terrace Farming
+Millet	57	24	Loamy	Crop Rotation
+Potato	192	30	Chalky	Fertilizer Management
+Rice	141	38	Sandy	Conservation Tillage
+Sugarcane	183	26	Silty	Drought-Resistant Varieties
+Wheat	74	40	Chalky	Precision Farming
+Cotton	85	39	Sandy	Rainwater Harvesting
+Cotton	68	20	Sandy	Integrated Pest Management
+Tomato	145	37	Clay	Soil Amendment
+Cotton	101	28	Sandy	Conservation Tillage
+Sugarcane	192	30	Clay	Organic Fertilizers
+Barley	148	38	Chalky	Fertilizer Management
+Rice	99	37	Sandy	Cover Cropping
+Wheat	58	22	Chalky	Organic Fertilizers
+Sugarcane	134	40	Loamy	Terrace Farming
+Barley	147	26	Clay	Rainwater Harvesting
+Tomato	181	40	Silty	Crop Rotation
+Millet	135	33	Chalky	Fertilizer Management
+Barley	60	29	Sandy	Irrigation Scheduling
+Tomato	194	30	Loamy	Agroforestry
+Rice	160	33	Peaty	Conservation Tillage
+Barley	103	36	Peaty	Rainwater Harvesting
+Cotton	160	26	Loamy	Rainwater Harvesting
+Wheat	150	38	Peaty	Terrace Farming
+Sugarcane	182	37	Clay	Terrace Farming
+Soybean	145	31	Loamy	Cover Cropping
+Cotton	137	21	Silty	Rainwater Harvesting
+Wheat	157	30	Sandy	Hydroponic Cultivation
+Wheat	127	40	Sandy	Terrace Farming
+Soybean	66	38	Loamy	Crop Rotation
+Barley	50	38	Chalky	Agroforestry
+Tomato	134	23	Peaty	Fertilizer Management
+Barley	87	30	Sandy	Rainwater Harvesting
+Millet	168	38	Sandy	Crop Rotation
+Maize	121	31	Chalky	Drought-Resistant Varieties
+Soybean	194	40	Chalky	Fertilizer Management
+Cotton	104	26	Silty	Integrated Pest Management
+Potato	180	40	Silty	Irrigation Scheduling
